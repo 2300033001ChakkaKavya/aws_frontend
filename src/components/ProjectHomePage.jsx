@@ -22,7 +22,7 @@ export class ProjectHomePage extends Component {
   }
 
   // ✅ Backend URL (from .env or fallback)
-  BASE_URL = "http://ec2-54-163-37-209.compute-1.amazonaws.com:8081/";
+  BASE_URL = "http://ec2-44-220-158-40.compute-1.amazonaws.com:8081/";
 
   // ✅ Toggle Modals
   toggleSignup = () => {
